@@ -32,12 +32,13 @@ Documentation can be found [here](docs/README.md).
 
 ## Project Structure
 
-| Directory                      | Contents                                       |
-|--------------------------------|------------------------------------------------|
-| [applications](./applications/README.md)            | Dockerized runnable applications and examples. |
-| [libraries](./libraries/README.md)               | Shared libraries.                              |
-| [plugins](./plugins/README.md)                 | Non-essential plugins.                         |
-| [scripts](./scripts/README.md) | Handy scripts.                                 |
+| Directory                                                 | Contents                                       |
+|-----------------------------------------------------------|------------------------------------------------|
+| [applications](./applications/README.md)                  | Dockerized runnable applications and examples. |
+| [libraries](./libraries/README.md)                        | Shared libraries.                              |
+| [plugins](./plugins/README.md)                            | Non-essential plugins.                         |
+| [code-coveraghe-report](./code-coverage-report/README.md) | Code coverage                                  |
+| [scripts](./scripts/README.md)                            | Handy scripts.                                 |
 
 * Libraries depend on zero or more third party dependencies.
 * Plugins depend on libraries.
